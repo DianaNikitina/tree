@@ -1,0 +1,6 @@
+digraph structs {
+rankdir=TB;
+88167088652352 [shape=Mrecord; style = filled; fillcolor = "#b5ebfaff"; color = "#030303ff"; label="{number = 10 | {left = (nil) | right = 0x503000000070}}";]
+88167088652400 [shape=Mrecord; style = filled; fillcolor = "#b5ebfaff"; color = "#030303ff"; label="{number = 20 | {left = (nil) | right = (nil)}}";]
+88167088652352->88167088652400[color = "#f93319ff"]
+}
